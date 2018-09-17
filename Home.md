@@ -1,4 +1,5 @@
   A
+
 Displays only files with the specified file attributes. Attributes is a series of letters, each representing an attribute as shown below.
 Displays only the names of those directories and files with the attributes that you specify. If you omit /a, dir displays the names of all files except hidden and system files. 
 If you use /a without specifying Attributes, dir displays the names of all files, including hidden and system files.
